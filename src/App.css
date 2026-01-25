@@ -1,0 +1,16 @@
+.tab-headers{
+
+  border: 1px solid black;
+
+  padding: 5px
+}
+.conraier{
+ display: flex;
+ padding:50px;
+ gap:1px
+}
+.active-component{
+     border: 2px solid black;
+    height: 300px;
+    margin-left: 50px;
+    padding: 5px}
